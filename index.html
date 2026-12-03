@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10251f"><meta name="description" content="A searchable digital library of mantras, stotras and granthas.">
+  <link rel="manifest" href="manifest.json"><link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css"><title>Mantra Grantha Library</title>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#home"><span class="brand-mark">ॐ</span><span><b>MANTRA</b><small>GRANTHA LIBRARY</small></span></a><button id="installBtn" class="install-btn" hidden>Install app</button></header>
+<main id="homeView">
+  <section class="hero"><div class="eyebrow">A DIGITAL COLLECTION</div><h1>Wisdom, one page<br><em>at a time.</em></h1><p>Explore mantras, stotras and sacred granthas in one beautifully organised library.</p><div class="stats"><div><strong id="entryCount">—</strong><span>INDEX ENTRIES</span></div><div><strong>2,993</strong><span>PDF PAGES</span></div><div><strong>01</strong><span>COLLECTION</span></div></div></section>
+  <section class="library-section"><div class="section-heading"><div><div class="eyebrow">THE COLLECTION</div><h2>Browse the index</h2></div><span class="live-dot">Complete index</span></div>
+    <label class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="Search mantras, stotras, granthas…" autocomplete="off"><kbd>⌘ K</kbd></label>
+    <div class="filter-row"><span id="resultCount">Loading index…</span><button id="clearSearch" class="text-btn" hidden>Clear search</button></div>
+    <div id="entryList" class="entry-list" aria-live="polite"></div><button id="loadMore" class="load-more" hidden>Load more entries</button>
+  </section>
+</main>
+<section id="readerView" class="reader-view" hidden>
+  <div class="reader-head"><button id="backBtn" class="back-btn">← <span>Library</span></button><div class="reader-title"><small>NOW READING</small><strong id="readerName">Mantra</strong></div><button id="fullBtn" class="tool-btn" title="Full screen">⛶</button></div>
+  <div class="reader-toolbar"><button id="prevBtn" class="tool-btn" title="Previous page">‹</button><div class="page-indicator"><input id="pageInput" type="number" min="1" max="2993" value="13"><span>/ 2993</span></div><button id="nextBtn" class="tool-btn" title="Next page">›</button><span class="toolbar-divider"></span><button id="zoomOut" class="tool-btn" title="Zoom out">−</button><span id="zoomLabel">100%</span><button id="zoomIn" class="tool-btn" title="Zoom in">+</button><button id="fitBtn" class="tool-btn fit-btn">Fit</button><a id="downloadBtn" class="tool-btn download-btn" href="pdf/library.pdf" download>↓</a></div>
+  <div id="pdfStage" class="pdf-stage"><div id="loading" class="loading">Opening page…</div><canvas id="pdfCanvas"></canvas></div>
+  <div class="reader-footer"><span id="pageCaption">Original PDF · High-resolution rendering</span><span>Pinch or use + / − to zoom</span></div>
+</section>
+<footer><span>ॐ</span> MANTRA GRANTHA LIBRARY <small>Built for thoughtful reading</small></footer>
+<script type="module" src="app.js"></script>
+</body></html>

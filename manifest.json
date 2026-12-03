@@ -1,0 +1,23 @@
+
+{
+  "name": "Mantra Grantha Library",
+  "short_name": "Mantra Library",
+  "description": "Search and read mantras, stotras and granthas.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#E87522",
+  "theme_color": "#E87522",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
